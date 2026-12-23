@@ -34,7 +34,7 @@ function App(){
  for(const id of activeIds.split(',')){(async()=>{try{const res=await fetch(API+'/api/orders/'+id+'/stream',{headers:{Authorization:'Bearer '+token},signal:controller.signal});if(!res.body)return;const reader=res.body.getReader(),decoder=new TextDecoder();let buf='';while(true){const {done,value}=await reader.read();if(done)break;buf+=decoder.decode(value,{stream:true});let i;while((i=buf.indexOf('\n\n'))>=0){const line=buf.slice(0,i);buf=buf.slice(i+2);if(line.startsWith('data: ')){const o:Order=JSON.parse(line.slice(6));setOrders(prev=>prev.map(x=>x.order_id===id?o:x));}}}}catch{}})()}
  const timer=setInterval(()=>api('/api/orders').then(setOrders).catch(()=>{}),5000);
  return()=>{controller.abort();clearInterval(timer)}},[token,activeIds]);
- useEffect(()=>end.current?.scrollIntoView({behavior:'smooth'}),[messages]);
+ useEffect(()=>{end.current?.scrollIntoView({behavior:'smooth'});},[messages]);
  async function authenticate(e:React.FormEvent){e.preventDefault();setError('');setBusy(true);try{const a=authMode==='demo'?await api('/api/eval/token','POST',draft):await api('/api/auth/'+authMode,'POST',authMode==='signup'?{email,password,profile:draft}:{email,password});localStorage.setItem('twiggy_token',a.token);setToken(a.token);setMessages([])}catch(e){setError((e as Error).message)}finally{setBusy(false)}}
  async function send(v:string){if(!v.trim()||busy)return;setBusy(true);setError('');setText('');setTab('chat');setMessages(m=>[...m,{role:'user',text:v},{role:'genie',text:'',trace:[]}]);try{
    const res=await fetch(API+'/api/chat/stream',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},body:JSON.stringify({message:v})});if(!res.ok||!res.body)throw Error('Chat request failed');
