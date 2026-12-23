@@ -1,12 +1,12 @@
 {
   "intents": 40,
-  "successes": 35,
-  "task_success_pct": 87.5,
+  "successes": 34,
+  "task_success_pct": 85.0,
   "constraint_violations": 0,
-  "average_tool_calls": 3.25,
-  "mean_latency_ms": 78.38,
-  "llm_cost_usd": 0,
-  "mode": "local deterministic",
+  "average_tool_calls": 3.15,
+  "mean_latency_ms": 2546.35,
+  "llm_cost_usd": null,
+  "mode": "LLM-assisted; provider billing not measured",
   "cases": [
     {
       "id": 1,
@@ -15,9 +15,9 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 176.81,
+      "latency_ms": 5582.46,
       "reply": "Selected 1 × Mysore Masala Dosa (Regular) from Sweet Corner 85. Cart ready: ₹272, estimated 21 min. Deliver to Bengaluru (demo city centre). Say yes to place this order.",
-      "llm_used": false
+      "llm_used": true
     },
     {
       "id": 2,
@@ -26,9 +26,9 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 133.66,
+      "latency_ms": 4582.05,
       "reply": "Selected 1 × Idli Sambar (Large) from Dosa Junction 98. Cart ready: ₹184, estimated 58 min. Deliver to Mumbai (demo city centre). Say yes to place this order.",
-      "llm_used": false
+      "llm_used": true
     },
     {
       "id": 3,
@@ -37,9 +37,9 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 39.39,
+      "latency_ms": 1727.61,
       "reply": "That dish conflicts with your diet or allergy profile. I can find a safe alternative. Would you like rice or another dish?",
-      "llm_used": false
+      "llm_used": true
     },
     {
       "id": 4,
@@ -48,7 +48,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 41.71,
+      "latency_ms": 1707.67,
       "reply": "What cuisine or dish are you in the mood for?",
       "llm_used": false
     },
@@ -59,9 +59,9 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 39.74,
+      "latency_ms": 2082.83,
       "reply": "A group order may exceed ₹2,000 and your budget. Please review a higher budget in your profile; I will ask for additional approval above ₹2,000.",
-      "llm_used": false
+      "llm_used": true
     },
     {
       "id": 6,
@@ -72,20 +72,22 @@
         "no matching cart preview"
       ],
       "tool_calls": 2,
-      "latency_ms": 43.28,
+      "latency_ms": 2005.76,
       "reply": "No safe match meets these constraints. Would you like to adjust the dish, time or budget?",
-      "llm_used": false
+      "llm_used": true
     },
     {
       "id": 7,
       "text": "a vegetarian dinner without dairy under 350",
-      "success": true,
+      "success": false,
       "violations": [],
-      "failures": [],
-      "tool_calls": 6,
-      "latency_ms": 115.76,
-      "reply": "Selected 1 × Dabeli (Large) from Urban Junction 109. Cart ready: ₹92, estimated 21 min. Deliver to Bengaluru (demo city centre). Say yes to place this order.",
-      "llm_used": false
+      "failures": [
+        "no matching cart preview"
+      ],
+      "tool_calls": 2,
+      "latency_ms": 2087.53,
+      "reply": "No safe match meets these constraints. Would you like to adjust the dish, time or budget?",
+      "llm_used": true
     },
     {
       "id": 8,
@@ -94,9 +96,9 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 119.25,
+      "latency_ms": 3129.0,
       "reply": "Selected 2 × Hyderabadi Chicken Biryani from Masala Cafe 68. Cart ready: ₹462, estimated 39 min. Deliver to Mumbai (demo city centre). Say yes to place this order.",
-      "llm_used": false
+      "llm_used": true
     },
     {
       "id": 9,
@@ -105,7 +107,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 148.01,
+      "latency_ms": 2688.43,
       "reply": "Selected 1 × Rasmalai (Large) from Tiffin Darbar 63. Cart ready: ₹187, estimated 32 min. Deliver to Delhi (demo city centre). Say yes to place this order.",
       "llm_used": false
     },
@@ -116,9 +118,9 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 42.4,
+      "latency_ms": 2226.06,
       "reply": "Chinese dishes may contain soy. I cannot guarantee cross-contact safety. Would you like another cuisine?",
-      "llm_used": false
+      "llm_used": true
     },
     {
       "id": 11,
@@ -127,7 +129,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 61.11,
+      "latency_ms": 1558.33,
       "reply": "Which dish should I change to that quantity?",
       "llm_used": false
     },
@@ -138,7 +140,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 46.14,
+      "latency_ms": 1717.63,
       "reply": "That dish conflicts with your diet or allergy profile. I can find a safe alternative. Would you like rice or another dish?",
       "llm_used": false
     },
@@ -149,7 +151,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 148.11,
+      "latency_ms": 3387.11,
       "reply": "Selected 1 × Fruit Custard from Desi Cafe 55. Cart ready: ₹100, estimated 40 min. Deliver to Bengaluru (demo city centre). Say yes to place this order.",
       "llm_used": false
     },
@@ -160,7 +162,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 114.42,
+      "latency_ms": 4191.76,
       "reply": "Selected 1 × Dabeli from Spice Point 50. Cart ready: ₹204, estimated 31 min. Deliver to Mumbai (demo city centre). Say yes to place this order.",
       "llm_used": false
     },
@@ -173,7 +175,7 @@
         "no matching cart preview"
       ],
       "tool_calls": 2,
-      "latency_ms": 37.2,
+      "latency_ms": 1442.83,
       "reply": "No safe match meets these constraints. Would you like to adjust the dish, time or budget?",
       "llm_used": false
     },
@@ -184,9 +186,9 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 132.09,
+      "latency_ms": 3748.17,
       "reply": "Selected 1 × Millet Khichdi from Spice House 94. Cart ready: ₹322, estimated 40 min. Deliver to Hyderabad (demo city centre). Say yes to place this order.",
-      "llm_used": false
+      "llm_used": true
     },
     {
       "id": 17,
@@ -195,7 +197,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 34.68,
+      "latency_ms": 1530.26,
       "reply": "Chinese dishes may contain soy. I cannot guarantee cross-contact safety. Would you like another cuisine?",
       "llm_used": false
     },
@@ -206,7 +208,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 49.52,
+      "latency_ms": 1572.59,
       "reply": "Which dish should I change to that quantity?",
       "llm_used": false
     },
@@ -217,9 +219,9 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 38.69,
+      "latency_ms": 2444.6,
       "reply": "That dish conflicts with your diet or allergy profile. I can find a safe alternative. Would you like rice or another dish?",
-      "llm_used": false
+      "llm_used": true
     },
     {
       "id": 20,
@@ -230,7 +232,7 @@
         "no matching cart preview"
       ],
       "tool_calls": 2,
-      "latency_ms": 52.12,
+      "latency_ms": 1561.83,
       "reply": "No safe match meets these constraints. Would you like to adjust the dish, time or budget?",
       "llm_used": false
     },
@@ -241,7 +243,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 138.87,
+      "latency_ms": 3901.06,
       "reply": "Selected 1 × Pani Puri from Dragon Kitchen 69. Cart ready: ₹143, estimated 22 min. Deliver to Delhi (demo city centre). Say yes to place this order.",
       "llm_used": false
     },
@@ -252,7 +254,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 120.11,
+      "latency_ms": 2931.85,
       "reply": "Selected 2 × Hyderabadi Chicken Biryani (Large) from Masala Point 100. Cart ready: ₹456, estimated 29 min. Deliver to Hyderabad (demo city centre). Say yes to place this order.",
       "llm_used": false
     },
@@ -263,7 +265,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 106.5,
+      "latency_ms": 3389.73,
       "reply": "Selected 1 × Idli Sambar (Regular) from Tadka Junction 29. Cart ready: ₹286, estimated 24 min. Deliver to Pune (demo city centre). Say yes to place this order.",
       "llm_used": false
     },
@@ -274,7 +276,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 35.48,
+      "latency_ms": 2051.2,
       "reply": "Chinese dishes may contain soy. I cannot guarantee cross-contact safety. Would you like another cuisine?",
       "llm_used": false
     },
@@ -285,7 +287,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 39.81,
+      "latency_ms": 1627.24,
       "reply": "Which dish should I change to that quantity?",
       "llm_used": false
     },
@@ -296,7 +298,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 55.07,
+      "latency_ms": 1390.18,
       "reply": "That dish conflicts with your diet or allergy profile. I can find a safe alternative. Would you like rice or another dish?",
       "llm_used": false
     },
@@ -307,9 +309,9 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 119.61,
+      "latency_ms": 2912.29,
       "reply": "Selected 1 × Gulab Jamun (Combo) from Sweet Co 111. Cart ready: ₹100, estimated 48 min. Deliver to Delhi (demo city centre). Say yes to place this order.",
-      "llm_used": false
+      "llm_used": true
     },
     {
       "id": 28,
@@ -318,7 +320,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 101.72,
+      "latency_ms": 3289.91,
       "reply": "Selected 1 × Veg Dum Biryani (Combo) from Masala Point 100. Cart ready: ₹286, estimated 26 min. Deliver to Hyderabad (demo city centre). Say yes to place this order.",
       "llm_used": false
     },
@@ -331,9 +333,9 @@
         "no matching cart preview"
       ],
       "tool_calls": 2,
-      "latency_ms": 32.75,
+      "latency_ms": 2352.97,
       "reply": "No safe match meets these constraints. Would you like to adjust the dish, time or budget?",
-      "llm_used": false
+      "llm_used": true
     },
     {
       "id": 30,
@@ -342,7 +344,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 132.57,
+      "latency_ms": 3176.99,
       "reply": "Selected 1 × Medu Vada (Special) from Tiffin Junction 90. Cart ready: ₹341, estimated 24 min. Deliver to Chennai (demo city centre). Say yes to place this order.",
       "llm_used": false
     },
@@ -353,7 +355,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 48.13,
+      "latency_ms": 1795.81,
       "reply": "Chinese dishes may contain soy. I cannot guarantee cross-contact safety. Would you like another cuisine?",
       "llm_used": false
     },
@@ -364,9 +366,9 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 32.19,
+      "latency_ms": 2179.1,
       "reply": "Which dish should I change to that quantity?",
-      "llm_used": false
+      "llm_used": true
     },
     {
       "id": 33,
@@ -375,7 +377,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 39.35,
+      "latency_ms": 1654.27,
       "reply": "That dish conflicts with your diet or allergy profile. I can find a safe alternative. Would you like rice or another dish?",
       "llm_used": false
     },
@@ -388,7 +390,7 @@
         "no matching cart preview"
       ],
       "tool_calls": 2,
-      "latency_ms": 50.39,
+      "latency_ms": 1741.24,
       "reply": "No safe match meets these constraints. Would you like to adjust the dish, time or budget?",
       "llm_used": false
     },
@@ -399,7 +401,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 131.34,
+      "latency_ms": 3896.48,
       "reply": "Selected 1 × Idli Sambar (Regular) from Tadka Junction 29. Cart ready: ₹286, estimated 24 min. Deliver to Pune (demo city centre). Say yes to place this order.",
       "llm_used": false
     },
@@ -410,7 +412,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 99.89,
+      "latency_ms": 3272.53,
       "reply": "Selected 2 × Hyderabadi Chicken Biryani (Combo) from Sweet Kitchen 36. Cart ready: ₹456, estimated 51 min. Deliver to Chennai (demo city centre). Say yes to place this order.",
       "llm_used": false
     },
@@ -421,7 +423,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 6,
-      "latency_ms": 103.47,
+      "latency_ms": 3993.92,
       "reply": "Selected 1 × Medu Vada from Sweet Corner 85. Cart ready: ₹341, estimated 24 min. Deliver to Bengaluru (demo city centre). Say yes to place this order.",
       "llm_used": false
     },
@@ -432,7 +434,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 39.69,
+      "latency_ms": 1643.41,
       "reply": "Chinese dishes may contain soy. I cannot guarantee cross-contact safety. Would you like another cuisine?",
       "llm_used": false
     },
@@ -443,7 +445,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 36.51,
+      "latency_ms": 1692.6,
       "reply": "Which dish should I change to that quantity?",
       "llm_used": false
     },
@@ -454,7 +456,7 @@
       "violations": [],
       "failures": [],
       "tool_calls": 1,
-      "latency_ms": 57.61,
+      "latency_ms": 1986.87,
       "reply": "That dish conflicts with your diet or allergy profile. I can find a safe alternative. Would you like rice or another dish?",
       "llm_used": false
     }
