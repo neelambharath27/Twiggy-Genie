@@ -1,0 +1,14 @@
+PASS anonymous MCP denied
+PASS MCP initialize and tool discovery
+PASS nonveg and forged ID rejected
+PASS budget, sanitization and user isolation
+PASS stale, replay and cross-user order protection
+PASS simulated lifecycle
+PASS two-step high-value flow
+PASS allergen and closed restaurant rejection
+PASS signup and login
+PASS agent preview, multi-turn update and explicit confirmation
+PASS expired confirmation rejected
+PASS actual injected restaurant data isolated
+PASS early order cancellation
+13 integration checks passed

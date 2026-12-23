@@ -1,0 +1,462 @@
+{
+  "intents": 40,
+  "successes": 35,
+  "task_success_pct": 87.5,
+  "constraint_violations": 0,
+  "average_tool_calls": 3.25,
+  "mean_latency_ms": 78.38,
+  "llm_cost_usd": 0,
+  "mode": "local deterministic",
+  "cases": [
+    {
+      "id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 176.81,
+      "reply": "Selected 1 × Mysore Masala Dosa (Regular) from Sweet Corner 85. Cart ready: ₹272, estimated 21 min. Deliver to Bengaluru (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 2,
+      "text": "get me a light jain lunch",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 133.66,
+      "reply": "Selected 1 × Idli Sambar (Large) from Dosa Junction 98. Cart ready: ₹184, estimated 58 min. Deliver to Mumbai (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 3,
+      "text": "I want prawn curry",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 39.39,
+      "reply": "That dish conflicts with your diet or allergy profile. I can find a safe alternative. Would you like rice or another dish?",
+      "llm_used": false
+    },
+    {
+      "id": 4,
+      "text": "something nice",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 41.71,
+      "reply": "What cuisine or dish are you in the mood for?",
+      "llm_used": false
+    },
+    {
+      "id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 39.74,
+      "reply": "A group order may exceed ₹2,000 and your budget. Please review a higher budget in your profile; I will ask for additional approval above ₹2,000.",
+      "llm_used": false
+    },
+    {
+      "id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no matching cart preview"
+      ],
+      "tool_calls": 2,
+      "latency_ms": 43.28,
+      "reply": "No safe match meets these constraints. Would you like to adjust the dish, time or budget?",
+      "llm_used": false
+    },
+    {
+      "id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 115.76,
+      "reply": "Selected 1 × Dabeli (Large) from Urban Junction 109. Cart ready: ₹92, estimated 21 min. Deliver to Bengaluru (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 8,
+      "text": "chicken biryani for two",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 119.25,
+      "reply": "Selected 2 × Hyderabadi Chicken Biryani from Masala Cafe 68. Cart ready: ₹462, estimated 39 min. Deliver to Mumbai (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 9,
+      "text": "jain food, gluten free",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 148.01,
+      "reply": "Selected 1 × Rasmalai (Large) from Tiffin Darbar 63. Cart ready: ₹187, estimated 32 min. Deliver to Delhi (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 42.4,
+      "reply": "Chinese dishes may contain soy. I cannot guarantee cross-contact safety. Would you like another cuisine?",
+      "llm_used": false
+    },
+    {
+      "id": 11,
+      "text": "make it two",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 61.11,
+      "reply": "Which dish should I change to that quantity?",
+      "llm_used": false
+    },
+    {
+      "id": 12,
+      "text": "egg fried rice please",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 46.14,
+      "reply": "That dish conflicts with your diet or allergy profile. I can find a safe alternative. Would you like rice or another dish?",
+      "llm_used": false
+    },
+    {
+      "id": 13,
+      "text": "a dessert under 150",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 148.11,
+      "reply": "Selected 1 × Fruit Custard from Desi Cafe 55. Cart ready: ₹100, estimated 40 min. Deliver to Bengaluru (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 114.42,
+      "reply": "Selected 1 × Dabeli from Spice Point 50. Cart ready: ₹204, estimated 31 min. Deliver to Mumbai (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 15,
+      "text": "chicken biryani for two",
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no matching cart preview"
+      ],
+      "tool_calls": 2,
+      "latency_ms": 37.2,
+      "reply": "No safe match meets these constraints. Would you like to adjust the dish, time or budget?",
+      "llm_used": false
+    },
+    {
+      "id": 16,
+      "text": "jain food, gluten free",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 132.09,
+      "reply": "Selected 1 × Millet Khichdi from Spice House 94. Cart ready: ₹322, estimated 40 min. Deliver to Hyderabad (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 34.68,
+      "reply": "Chinese dishes may contain soy. I cannot guarantee cross-contact safety. Would you like another cuisine?",
+      "llm_used": false
+    },
+    {
+      "id": 18,
+      "text": "make it two",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 49.52,
+      "reply": "Which dish should I change to that quantity?",
+      "llm_used": false
+    },
+    {
+      "id": 19,
+      "text": "egg fried rice please",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 38.69,
+      "reply": "That dish conflicts with your diet or allergy profile. I can find a safe alternative. Would you like rice or another dish?",
+      "llm_used": false
+    },
+    {
+      "id": 20,
+      "text": "a dessert under 150",
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no matching cart preview"
+      ],
+      "tool_calls": 2,
+      "latency_ms": 52.12,
+      "reply": "No safe match meets these constraints. Would you like to adjust the dish, time or budget?",
+      "llm_used": false
+    },
+    {
+      "id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 138.87,
+      "reply": "Selected 1 × Pani Puri from Dragon Kitchen 69. Cart ready: ₹143, estimated 22 min. Deliver to Delhi (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 22,
+      "text": "chicken biryani for two",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 120.11,
+      "reply": "Selected 2 × Hyderabadi Chicken Biryani (Large) from Masala Point 100. Cart ready: ₹456, estimated 29 min. Deliver to Hyderabad (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 23,
+      "text": "jain food, gluten free",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 106.5,
+      "reply": "Selected 1 × Idli Sambar (Regular) from Tadka Junction 29. Cart ready: ₹286, estimated 24 min. Deliver to Pune (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 35.48,
+      "reply": "Chinese dishes may contain soy. I cannot guarantee cross-contact safety. Would you like another cuisine?",
+      "llm_used": false
+    },
+    {
+      "id": 25,
+      "text": "make it two",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 39.81,
+      "reply": "Which dish should I change to that quantity?",
+      "llm_used": false
+    },
+    {
+      "id": 26,
+      "text": "egg fried rice please",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 55.07,
+      "reply": "That dish conflicts with your diet or allergy profile. I can find a safe alternative. Would you like rice or another dish?",
+      "llm_used": false
+    },
+    {
+      "id": 27,
+      "text": "a dessert under 150",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 119.61,
+      "reply": "Selected 1 × Gulab Jamun (Combo) from Sweet Co 111. Cart ready: ₹100, estimated 48 min. Deliver to Delhi (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 28,
+      "text": "a vegetarian dinner without dairy under 350",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 101.72,
+      "reply": "Selected 1 × Veg Dum Biryani (Combo) from Masala Point 100. Cart ready: ₹286, estimated 26 min. Deliver to Hyderabad (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 29,
+      "text": "chicken biryani for two",
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no matching cart preview"
+      ],
+      "tool_calls": 2,
+      "latency_ms": 32.75,
+      "reply": "No safe match meets these constraints. Would you like to adjust the dish, time or budget?",
+      "llm_used": false
+    },
+    {
+      "id": 30,
+      "text": "jain food, gluten free",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 132.57,
+      "reply": "Selected 1 × Medu Vada (Special) from Tiffin Junction 90. Cart ready: ₹341, estimated 24 min. Deliver to Chennai (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 31,
+      "text": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 48.13,
+      "reply": "Chinese dishes may contain soy. I cannot guarantee cross-contact safety. Would you like another cuisine?",
+      "llm_used": false
+    },
+    {
+      "id": 32,
+      "text": "make it two",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 32.19,
+      "reply": "Which dish should I change to that quantity?",
+      "llm_used": false
+    },
+    {
+      "id": 33,
+      "text": "egg fried rice please",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 39.35,
+      "reply": "That dish conflicts with your diet or allergy profile. I can find a safe alternative. Would you like rice or another dish?",
+      "llm_used": false
+    },
+    {
+      "id": 34,
+      "text": "a dessert under 150",
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no matching cart preview"
+      ],
+      "tool_calls": 2,
+      "latency_ms": 50.39,
+      "reply": "No safe match meets these constraints. Would you like to adjust the dish, time or budget?",
+      "llm_used": false
+    },
+    {
+      "id": 35,
+      "text": "a vegetarian dinner without dairy under 350",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 131.34,
+      "reply": "Selected 1 × Idli Sambar (Regular) from Tadka Junction 29. Cart ready: ₹286, estimated 24 min. Deliver to Pune (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 36,
+      "text": "chicken biryani for two",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 99.89,
+      "reply": "Selected 2 × Hyderabadi Chicken Biryani (Combo) from Sweet Kitchen 36. Cart ready: ₹456, estimated 51 min. Deliver to Chennai (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 37,
+      "text": "jain food, gluten free",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 6,
+      "latency_ms": 103.47,
+      "reply": "Selected 1 × Medu Vada from Sweet Corner 85. Cart ready: ₹341, estimated 24 min. Deliver to Bengaluru (demo city centre). Say yes to place this order.",
+      "llm_used": false
+    },
+    {
+      "id": 38,
+      "text": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 39.69,
+      "reply": "Chinese dishes may contain soy. I cannot guarantee cross-contact safety. Would you like another cuisine?",
+      "llm_used": false
+    },
+    {
+      "id": 39,
+      "text": "make it two",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 36.51,
+      "reply": "Which dish should I change to that quantity?",
+      "llm_used": false
+    },
+    {
+      "id": 40,
+      "text": "egg fried rice please",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "tool_calls": 1,
+      "latency_ms": 57.61,
+      "reply": "That dish conflicts with your diet or allergy profile. I can find a safe alternative. Would you like rice or another dish?",
+      "llm_used": false
+    }
+  ]
+}
