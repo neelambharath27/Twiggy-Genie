@@ -121,3 +121,37 @@ git push -u origin main
 - Bonus: browser voice input/output (browser-dependent), limited Hinglish affirmation and search terms, past-order memory, live tracking, trace. Group links and weather suggestions not implemented.
 
 See ARCHITECTURE.md for detailed design. The prototype is for simulated ordering only.
+## Live Deployment and Final Verification
+
+- GitHub: https://github.com/neelambharath27/Twiggy-Genie
+- Live application: https://twiggy-genie-oxw6.onrender.com
+- MCP endpoint: https://twiggy-genie-oxw6.onrender.com/mcp
+- Database: Neon PostgreSQL
+- LLM provider: Groq
+- Transport: Authenticated Streamable HTTP
+
+### Evaluation Results
+
+| Metric | Local | Latest Live |
+|---|---:|---:|
+| Total intents | 40 | 40 |
+| Successful tasks | 35 | 34 |
+| Task success | 87.5% | 85% |
+| Observed constraint violations | 0 | 0 |
+| Average tool calls | 3.25 | 3.15 |
+| Mean latency | 78.38 ms | 2546.35 ms |
+| LLM cost | $0 | Not measured |
+
+### Verified Tests
+
+- 13/13 local integration checks passed.
+- All 10 MCP tools discovered using MCP Inspector.
+- Remote authentication verified.
+- Live search, cart, preview and checkout verified.
+- Simulated order successfully reached DELIVERED.
+- Invalid and reused confirmation IDs rejected.
+- Neon PostgreSQL and Groq connectivity verified.
+
+### Limitations
+
+Live LLM-assisted evaluation results vary between runs. Six intents failed in the latest evaluation, with zero observed constraint violations. Provider billing and hidden test results remain unmeasured. Food ordering and delivery are simulated.
