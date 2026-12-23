@@ -134,3 +134,64 @@ Walkthrough
 - Eval failure: “Spice House 7” doesn't exist. We fail safely rather than redirect to an unrelated restaurant. The parser boundary bug was fixed and re-tested.
 - Bonus: browser voice input/output (browser-dependent), limited Hinglish affirmation and search terms, past-order memory, live tracking, trace. Group links and weather suggestions not implemented.
 See ARCHITECTURE.md for detailed design. The prototype is for simulated ordering only.
+## Demo Access
+
+No shared login credentials are required.
+
+1. Open https://twiggy-genie-oxw6.onrender.com
+2. Select Demo.
+3. Configure the city, dietary preference, allergens,
+   budget and delivery address.
+4. Click Start Demo.
+5. Enter a food ordering request in Genie Chat.
+
+For automated MCP verification, obtain a fresh bearer
+token using POST /api/eval/token.
+
+## Feature Status
+
+| Feature | Status |
+|---|---|
+| Authentication and user profiles | Implemented |
+| Restaurant search and menu filters | Implemented |
+| Cart management | Implemented |
+| Authenticated remote MCP server | Implemented |
+| All eight mandatory MCP tools | Implemented |
+| Two additional cart tools | Implemented |
+| AI-assisted natural-language ordering | Implemented |
+| Multi-turn conversations | Implemented |
+| Dietary and allergen guardrails | Implemented |
+| Budget validation | Implemented |
+| Secure order confirmation | Implemented |
+| Prompt injection isolation | Implemented |
+| Order status simulator | Implemented |
+| Streaming chat and tool traces | Implemented |
+| Preference memory | Implemented |
+| Live order tracking | Implemented |
+| Voice ordering | Browser-dependent |
+| Hinglish support | Limited |
+| Group ordering | Not implemented |
+| Weather suggestions | Not implemented |
+
+## AI Usage Log
+
+| AI tool | Purpose |
+|---|---|
+| ChatGPT | Architecture and source code generation |
+| ChatGPT | Frontend, backend and MCP implementation |
+| ChatGPT | Debugging and testing assistance |
+| ChatGPT | Documentation and deployment guidance |
+| Groq | Runtime natural-language intent extraction |
+
+The developer configured the Windows environment,
+GitHub repository, Neon database, Groq API and Render
+deployment, and executed local integration tests,
+live evaluations and remote MCP verification.
+
+The system uses deterministic backend guardrails
+for safety-critical commerce operations rather than
+relying solely on LLM instructions.
+
+AI assistance was used during development.
+Evaluation results and remaining limitations are
+reported transparently.
